@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+
+.bg-container {
+    background-color: white;
+    height: 100vh;
+}
+
+.form-container {
+    background-image: radial-gradient(circle farthest-corner at 10% 20%, rgba(235, 183, 241, 1) 17.3%, rgba(228, 145, 235, 1) 90%);
+    padding: 20px;
+    text-align: center;
+    height: 300px;
+    width: 250px;
+    border-radius: 15px;
+}
+
+.paragraph {
+    font-family: "Roboto";
+    font-size: 20px;
+    font-weight: 600;
+    color: #010a04;
+}
+
+.input {
+    font-size: 15px;
+    font-family: "Roboto";
+    font-weight: 600;
+    height: 30px;
+    border-radius: 10px;
+    border-width: 1px;
+    text-align: center;
+    border-style: solid;
+}
+
+.message {
+    font-family: "Roboto";
+    font-size: 15px;
+    font-weight: 600;
+    padding: 7px;
+}
+
+.button-sign-in {
+    height: 30px;
+    width: 80px;
+    font-family: "Roboto";
+    font-size: 15px;
+    font-weight: 600;
+    color: #0d000d;
+    margin-top: 30px;
+    border-radius: 10px;
+    border-style: solid;
+
+}
